@@ -4,6 +4,84 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00293</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>S.Res. 979</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>36</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: S. Res. 979; An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.</title>
+    </vote>
+    <vote>
+      <vote_number>00292</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>S.J.Res. 204</issue>
+      <question>On the Motion to Proceed
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>36</yeas>
+        <nays>51</nays>
+      </vote_tally>
+      <title>Motion to Proceed to S.J. Res. 204; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to "Rescinding the Definition of 'Harm' Under the Endangered Species Act".</title>
+    </vote>
+    <vote>
+      <vote_number>00291</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>H.J.Res. 213</issue>
+      <question>On the Joint Resolution
+         </question>
+      <result>Passed</result>
+      <vote_tally>
+        <yeas>50</yeas>
+        <nays>39</nays>
+      </vote_tally>
+      <title>H.J. Res. 213; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision".</title>
+    </vote>
+    <vote>
+      <vote_number>00290</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>S.J.Res. 210</issue>
+      <question>On the Motion to Proceed
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Motion to Proceed to S.J. Res. 210; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision".</title>
+    </vote>
+    <vote>
+      <vote_number>00289</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>S.J.Res. 210</issue>
+      <question>On the Motion to Table
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>52</yeas>
+        <nays>45</nays>
+      </vote_tally>
+      <title>Motion to Table the Point of Order re: S.J. Res. 210; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision".</title>
+    </vote>
+    <vote>
+      <vote_number>00288</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>H.J.Res. 210</issue>
+      <question>On the Joint Resolution
+         </question>
+      <result>Passed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>H.J. Res. 210; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision".</title>
+    </vote>
+    <vote>
       <vote_number>00287</vote_number>
       <vote_date>02-Dec</vote_date>
       <issue>S.J.Res. 209</issue>
