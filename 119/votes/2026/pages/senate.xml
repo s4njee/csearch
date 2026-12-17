@@ -4,6 +4,71 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00315</vote_number>
+      <vote_date>17-Dec</vote_date>
+      <issue>H.R. 11270</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>92</yeas>
+        <nays>7</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: H.R. 11270; A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
+    </vote>
+    <vote>
+      <vote_number>00314</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1505-2</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>49</yeas>
+        <nays>41</nays>
+      </vote_tally>
+      <title>Confirmation: William Grayson Lambert, of South Carolina, to be U.S. District Judge for the District of South Carolina</title>
+    </vote>
+    <vote>
+      <vote_number>00313</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1505-2</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>48</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: William Grayson Lambert to be U.S. District Judge for the District of South Carolina</title>
+    </vote>
+    <vote>
+      <vote_number>00312</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1272-1</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>50</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Confirmation: Samuel D. Adkisson, of Tennessee, to be U.S. District Judge for the Eastern District of Tennessee</title>
+    </vote>
+    <vote>
+      <vote_number>00311</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1272-1</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Samuel D. Adkinsson to be U.S. District Judge for the Eastern District of Tennessee</title>
+    </vote>
+    <vote>
       <vote_number>00310</vote_number>
       <vote_date>16-Dec</vote_date>
       <issue>PN1272-2</issue>
